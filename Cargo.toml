@@ -33,7 +33,7 @@ redis = { version = "0.32.3", features = ["tokio-comp", "aio"], optional = true 
 reqwest = { version = "0.12.22", optional = true }
 futures-util = { version = "0.3.31" }
 dotenv = { version = "0.15.0" }
-serde_json = "1.0.133"
+serde_json = "1.0.143"
 anyhow = "1.0.93"
 time = "0.3.36"
 regex = "1.11.1"

@@ -29,7 +29,7 @@ tower-http = { version = "0.6.1", features = ["cors"], optional = true }
 web-sys = { version = "0.3.72", features = ["Selection", "Window"] }
 dioxus-web = { version = "0.6.3", features = ["hydrate"], optional = true }
 async-stripe = { version = "0.39.1", default-feature = false, features = ["runtime-tokio-hyper-rustls", "billing"], optional = true }
-redis = { version = "0.32.3", features = ["tokio-comp", "aio"], optional = true }
+redis = { version = "0.32.6", features = ["tokio-comp", "aio"], optional = true }
 reqwest = { version = "0.12.22", optional = true }
 futures-util = { version = "0.3.31" }
 dotenv = { version = "0.15.0" }
